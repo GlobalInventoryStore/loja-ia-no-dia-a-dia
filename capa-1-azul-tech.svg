@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="2560" viewBox="0 0 1600 2560">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f2027"/>
+      <stop offset="0.5" stop-color="#203a43"/>
+      <stop offset="1" stop-color="#2c5364"/>
+    </linearGradient>
+    <linearGradient id="accent1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00d2ff"/>
+      <stop offset="1" stop-color="#3a7bd5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="2560" fill="url(#bg1)"/>
+  <circle cx="1300" cy="380" r="220" fill="none" stroke="#00d2ff" stroke-width="6" opacity="0.5"/>
+  <circle cx="1300" cy="380" r="150" fill="none" stroke="#00d2ff" stroke-width="4" opacity="0.3"/>
+  <circle cx="1300" cy="380" r="80" fill="#00d2ff" opacity="0.15"/>
+  <text x="1300" y="420" font-family="Arial, sans-serif" font-size="120" text-anchor="middle" fill="#ffffff" font-weight="bold">AI</text>
+  <rect x="120" y="640" width="420" height="14" fill="url(#accent1)" rx="7"/>
+  <text x="120" y="880" font-family="Arial, sans-serif" font-size="160" fill="#ffffff" font-weight="bold">IA no</text>
+  <text x="120" y="1060" font-family="Arial, sans-serif" font-size="160" fill="#00d2ff" font-weight="bold">Dia a Dia</text>
+  <text x="120" y="1250" font-family="Arial, sans-serif" font-size="64" fill="#cfd9df">Economize 1 hora por dia e</text>
+  <text x="120" y="1330" font-family="Arial, sans-serif" font-size="64" fill="#cfd9df">abra sua primeira renda</text>
+  <text x="120" y="1410" font-family="Arial, sans-serif" font-size="64" fill="#cfd9df">com Inteligência Artificial</text>
+  <rect x="120" y="1560" width="700" height="110" fill="none" stroke="#00d2ff" stroke-width="4" rx="55"/>
+  <text x="470" y="1632" font-family="Arial, sans-serif" font-size="52" fill="#ffffff" text-anchor="middle">SEM SABER TECNOLOGIA</text>
+  <text x="120" y="1900" font-family="Arial, sans-serif" font-size="48" fill="#8fa6b3">Guia prático · 7 dias · 20 prompts prontos</text>
+  <text x="120" y="2420" font-family="Arial, sans-serif" font-size="44" fill="#5f7a89">EDIÇÃO 2026</text>
+</svg>
